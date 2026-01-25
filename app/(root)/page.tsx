@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Hello from "./components/hello";
+import Hello from "../components/hello";
 
 const Home = () => {
   console.log("just test this words");
